@@ -5,6 +5,6 @@
     <title>Home</title>
 </head>
 <body>
-    <h1>lara_0818_u2</h1>>
+    <h1>lara_0818_u2</h1>
 </body>
 </html>
